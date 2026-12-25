@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="300" role="img" aria-label="Awesome Integrated Payroll &amp; HR">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+
+    <linearGradient id="flowLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" rx="16" fill="url(#bgGrad)"/>
+
+  <!-- Subtle background grid -->
+  <g stroke="#334155" stroke-width="1" opacity="0.25">
+    <line x1="0" y1="60" x2="1200" y2="60"/>
+    <line x1="0" y1="120" x2="1200" y2="120"/>
+    <line x1="0" y1="180" x2="1200" y2="180"/>
+    <line x1="0" y1="240" x2="1200" y2="240"/>
+    <line x1="200" y1="0" x2="200" y2="300"/>
+    <line x1="400" y1="0" x2="400" y2="300"/>
+    <line x1="600" y1="0" x2="600" y2="300"/>
+    <line x1="800" y1="0" x2="800" y2="300"/>
+    <line x1="1000" y1="0" x2="1000" y2="300"/>
+  </g>
+
+  <!-- Animated background flow lines (behind text) -->
+  <g opacity="0.45">
+    <path d="M 0 250 Q 300 210 600 250 T 1200 250" fill="none" stroke="url(#flowLine)" stroke-width="2.5">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite"
+        values="M 0 250 Q 300 210 600 250 T 1200 250;
+                M 0 250 Q 300 280 600 240 T 1200 250;
+                M 0 250 Q 300 210 600 250 T 1200 250"/>
+    </path>
+    <path d="M 0 50 Q 300 85 600 45 T 1200 50" fill="none" stroke="url(#flowLine)" stroke-width="2">
+      <animate attributeName="d" dur="10s" repeatCount="indefinite"
+        values="M 0 50 Q 300 85 600 45 T 1200 50;
+                M 0 50 Q 300 25 600 65 T 1200 50;
+                M 0 50 Q 300 85 600 45 T 1200 50"/>
+    </path>
+  </g>
+
+  <!-- Animated decorative nodes on the right & left edges (well clear of center text) -->
+  <g opacity="0.55">
+    <circle cx="95" cy="90" r="6" fill="#38bdf8">
+      <animate attributeName="cy" values="90;105;90" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="130" cy="210" r="4" fill="#c084fc">
+      <animate attributeName="cy" values="210;195;210" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1105" cy="95" r="5" fill="#818cf8">
+      <animate attributeName="cy" values="95;110;95" dur="5.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1070" cy="215" r="6" fill="#38bdf8">
+      <animate attributeName="cy" values="215;200;215" dur="6.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Foreground Title & Subtitle (always on top) -->
+  <g>
+    <rect x="180" y="68" width="840" height="164" rx="14" fill="#0f172a" fill-opacity="0.72" stroke="#334155" stroke-width="1"/>
+    <text x="600" y="132" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="42" font-weight="800" fill="#f8fafc" letter-spacing="0.5">
+      Awesome Integrated Payroll &amp; HR
+    </text>
+    <rect x="440" y="150" width="320" height="4" rx="2" fill="url(#accentGrad)"/>
+    <text x="600" y="185" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#cbd5e1">
+      Unified HRIS, Automated Gross-to-Net Payroll &amp; Statutory Compliance
+    </text>
+    <text x="600" y="212" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#94a3b8">
+      SaaS Platforms &amp; Open-Source Engines
+    </text>
+  </g>
+</svg>
