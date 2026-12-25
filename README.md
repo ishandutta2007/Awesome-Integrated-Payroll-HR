@@ -50,31 +50,31 @@ The global HR and payroll software market is estimated at **$20.5B–$30.4B** in
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Odoo Community HR & OCA Payroll (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo Community HR & OCA Payroll (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   LGPL-3.0 / AGPL-3.0 modular open-source ERP and HCM suite uniting employee records, contracts, timesheets, attendance, expenses, and localized batch payroll rules.
 
-- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   GPL-3.0 full-featured open-source ERP with integrated accounting, asset management, and core HR/payroll workflows built on the Frappe Framework.
 
-- **[Frappe HR (`frappe/hrms`)](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HR (`frappe/hrms`)](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   GPL-3.0 100% open-source HR and payroll suite featuring recruitment, onboarding, biometric/geolocation attendance, shift rosters, leave accruals, expense claims, salary structures, tax slabs, and a mobile PWA.
 
-- **[Horilla HR (`horilla-opensource/horilla`)](https://github.com/horilla-opensource/horilla)** [![GitHub stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
+- **[Horilla HR (`horilla-opensource/horilla`)](https://github.com/horilla-opensource/horilla)** [![GitHub_Stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
   LGPL-2.1 self-hosted Django HRMS and payroll platform covering recruitment, onboarding, attendance, leave management, performance OKRs, automated payslips, and a Flutter mobile app.
 
-- **[OrangeHRM Open Source (`orangehrm/orangehrm`)](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+- **[OrangeHRM Open Source (`orangehrm/orangehrm`)](https://github.com/orangehrm/orangehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
   GPL-3.0 established HR management platform offering Personnel Information Management (PIM), leave/time tracking, recruitment, performance appraisals, and React Native mobile access.
 
-- **[OpenFisca (`openfisca/openfisca-core`)](https://github.com/openfisca/openfisca-core)** [![GitHub stars](https://img.shields.io/github/stars/openfisca/openfisca-core?style=social&color=white)](https://github.com/openfisca/openfisca-core/stargazers)  
+- **[OpenFisca (`openfisca/openfisca-core`)](https://github.com/openfisca/openfisca-core)** [![GitHub_Stars](https://img.shields.io/github/stars/openfisca/openfisca-core?style=social&color=white)](https://github.com/openfisca/openfisca-core/stargazers)  
   AGPL-3.0 versatile microsimulation engine for modeling tax-benefit systems, statutory deductions, and social security rules as code.
 
-- **[PayrollEngine (`Payroll-Engine/PayrollEngine`)](https://github.com/Payroll-Engine/PayrollEngine)** [![GitHub stars](https://img.shields.io/github/stars/Payroll-Engine/PayrollEngine?style=social&color=white)](https://github.com/Payroll-Engine/PayrollEngine/stargazers)  
+- **[PayrollEngine (`Payroll-Engine/PayrollEngine`)](https://github.com/Payroll-Engine/PayrollEngine)** [![GitHub_Stars](https://img.shields.io/github/stars/Payroll-Engine/PayrollEngine?style=social&color=white)](https://github.com/Payroll-Engine/PayrollEngine/stargazers)  
   MIT-licensed API-first framework for regulation-driven payroll applications—multi-tenant and multi-country with stackable statutory tax rule layers and MCP AI integration.
 
-- **[TimeTrex Community Edition (`timetrex/TimeTrex`)](https://github.com/timetrex/TimeTrex)** [![GitHub stars](https://img.shields.io/github/stars/timetrex/TimeTrex?style=social&color=white)](https://github.com/timetrex/TimeTrex/stargazers)  
+- **[TimeTrex Community Edition (`timetrex/TimeTrex`)](https://github.com/timetrex/TimeTrex)** [![GitHub_Stars](https://img.shields.io/github/stars/timetrex/TimeTrex?style=social&color=white)](https://github.com/timetrex/TimeTrex/stargazers)  
   Open-source workforce management suite combining biometric time and attendance, shift scheduling, job costing, and automated gross-to-net payroll processing.
 
-- **[Frappe Global Payroll & Statutory Engine (`shyampandey1104/frappe-global-payroll-statutory-engine`)](https://github.com/shyampandey1104/frappe-global-payroll-statutory-engine)** [![GitHub stars](https://img.shields.io/github/stars/shyampandey1104/frappe-global-payroll-statutory-engine?style=social&color=white)](https://github.com/shyampandey1104/frappe-global-payroll-statutory-engine/stargazers)  
+- **[Frappe Global Payroll & Statutory Engine (`shyampandey1104/frappe-global-payroll-statutory-engine`)](https://github.com/shyampandey1104/frappe-global-payroll-statutory-engine)** [![GitHub_Stars](https://img.shields.io/github/stars/shyampandey1104/frappe-global-payroll-statutory-engine?style=social&color=white)](https://github.com/shyampandey1104/frappe-global-payroll-statutory-engine/stargazers)  
   Open-source multi-country payroll computation and bank disbursement module for Frappe HR implementing Indian statutory compliance (EPF, ESIC, Professional Tax, LWF, TDS) and UAE WPS/SIF files.
 
 ## 🤝 How to Contribute
@@ -95,4 +95,4 @@ Thank you for exploring **Awesome-Integrated-Payroll-HR**! If you find this list
 
 ## ⚠️ Disclaimer
 
-This list is curated for informational purposes. Pricing, valuations, and star counts are subject to change—always verify directly with the respective vendor or repository.
+This list is curated for informational purposes. Pricing, valuations, and Stars_Counts are subject to change—always verify directly with the respective vendor or repository.
